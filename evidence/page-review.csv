@@ -1,0 +1,13 @@
+source_pdf,page,invoice_id,source_total_cents,status,review_flags
+heldout-invoices.pdf,1,INV-2041,11000,cleared,
+heldout-invoices.pdf,2,INV-2042,4800,cleared,
+heldout-invoices.pdf,3,INV-2043,-1000,cleared,
+heldout-invoices.pdf,4,INV-2044,9900,held,invoice_date_unreadable|subtotal_unreadable
+heldout-invoices.pdf,5,INV-2045,6500,cleared,
+heldout-invoices.pdf,6,INV-2046,7000,cleared,
+heldout-invoices.pdf,7,INV-2047,9000,cleared,
+heldout-invoices.pdf,8,INV-2048,9000,held,invoice_date_unreadable|item_unreadable|subtotal_unreadable
+heldout-invoices.pdf,9,INV-2049,8600,held,invoice_arithmetic
+heldout-invoices.pdf,10,INV-2050,,held,total_unreadable
+heldout-invoices.pdf,11,INV-2051,6800,held,line_arithmetic
+heldout-invoices.pdf,12,INV-2052,7000,held,item_header_missing

@@ -1,0 +1,311 @@
+[
+  {
+    "page": 1,
+    "expect": "clearable",
+    "quality": "clean",
+    "invoice_id": "INV-2041",
+    "invoice_date": "2026-03-01",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 10205,
+    "freight_cents": 950,
+    "credit_cents": -155,
+    "total_cents": 11000,
+    "items": [
+      {
+        "sku": "00104",
+        "quantity": 2,
+        "unit_cents": 1840,
+        "line_cents": 3680
+      },
+      {
+        "sku": "00802",
+        "quantity": 3,
+        "unit_cents": 2175,
+        "line_cents": 6525
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "expect": "clearable",
+    "quality": "skew-noise",
+    "invoice_id": "INV-2042",
+    "invoice_date": "2026-03-02",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 4360,
+    "freight_cents": 640,
+    "credit_cents": -200,
+    "total_cents": 4800,
+    "items": [
+      {
+        "sku": "00024",
+        "quantity": 4,
+        "unit_cents": 725,
+        "line_cents": 2900
+      },
+      {
+        "sku": "08230",
+        "quantity": 1,
+        "unit_cents": 1460,
+        "line_cents": 1460
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "expect": "clearable",
+    "quality": "skew-noise",
+    "invoice_id": "INV-2043",
+    "invoice_date": "2026-03-03",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 5335,
+    "freight_cents": 0,
+    "credit_cents": -6335,
+    "total_cents": -1000,
+    "items": [
+      {
+        "sku": "04290",
+        "quantity": 3,
+        "unit_cents": 835,
+        "line_cents": 2505
+      },
+      {
+        "sku": "00337",
+        "quantity": 2,
+        "unit_cents": 1415,
+        "line_cents": 2830
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "expect": "clearable",
+    "quality": "skew-noise",
+    "invoice_id": "INV-2044",
+    "invoice_date": "2026-03-04",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 8520,
+    "freight_cents": 1380,
+    "credit_cents": 0,
+    "total_cents": 9900,
+    "items": [
+      {
+        "sku": "00050",
+        "quantity": 7,
+        "unit_cents": 580,
+        "line_cents": 4060
+      },
+      {
+        "sku": "48120",
+        "quantity": 2,
+        "unit_cents": 2230,
+        "line_cents": 4460
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "expect": "clearable",
+    "quality": "skew-noise",
+    "invoice_id": "INV-2045",
+    "invoice_date": "2026-03-05",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 6190,
+    "freight_cents": 810,
+    "credit_cents": -500,
+    "total_cents": 6500,
+    "items": [
+      {
+        "sku": "80044",
+        "quantity": 12,
+        "unit_cents": 315,
+        "line_cents": 3780
+      },
+      {
+        "sku": "00570",
+        "quantity": 2,
+        "unit_cents": 1205,
+        "line_cents": 2410
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "expect": "clearable",
+    "quality": "skew-noise",
+    "invoice_id": "INV-2046",
+    "invoice_date": "2026-03-06",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 5555,
+    "freight_cents": 1445,
+    "credit_cents": 0,
+    "total_cents": 7000,
+    "items": [
+      {
+        "sku": "61005",
+        "quantity": 4,
+        "unit_cents": 680,
+        "line_cents": 2720
+      },
+      {
+        "sku": "00016",
+        "quantity": 3,
+        "unit_cents": 945,
+        "line_cents": 2835
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "expect": "clearable",
+    "quality": "skew-noise",
+    "invoice_id": "INV-2047",
+    "invoice_date": "2026-03-07",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 8740,
+    "freight_cents": 560,
+    "credit_cents": -300,
+    "total_cents": 9000,
+    "items": [
+      {
+        "sku": "00621",
+        "quantity": 2,
+        "unit_cents": 1280,
+        "line_cents": 2560
+      },
+      {
+        "sku": "90803",
+        "quantity": 6,
+        "unit_cents": 1030,
+        "line_cents": 6180
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "expect": "clearable",
+    "quality": "skew-noise",
+    "invoice_id": "INV-2048",
+    "invoice_date": "2026-03-08",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 8780,
+    "freight_cents": 620,
+    "credit_cents": -400,
+    "total_cents": 9000,
+    "items": [
+      {
+        "sku": "09350",
+        "quantity": 3,
+        "unit_cents": 1460,
+        "line_cents": 4380
+      },
+      {
+        "sku": "00115",
+        "quantity": 5,
+        "unit_cents": 880,
+        "line_cents": 4400
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "expect": "hold",
+    "quality": "wrong-total",
+    "required_flag": "invoice_arithmetic",
+    "exact_flags": [
+      "invoice_arithmetic"
+    ],
+    "invoice_id": "INV-2049",
+    "invoice_date": "2026-03-09",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 7600,
+    "freight_cents": 900,
+    "credit_cents": 0,
+    "total_cents": 8600,
+    "items": [
+      {
+        "sku": "90021",
+        "quantity": 2,
+        "unit_cents": 1625,
+        "line_cents": 3250
+      },
+      {
+        "sku": "04109",
+        "quantity": 3,
+        "unit_cents": 1450,
+        "line_cents": 4350
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "expect": "hold",
+    "quality": "missing-digits",
+    "required_flag": "total_unreadable",
+    "invoice_id": "INV-2050",
+    "invoice_date": "2026-03-10",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 9000,
+    "freight_cents": 750,
+    "credit_cents": -150,
+    "total_cents": null,
+    "items": [
+      {
+        "sku": "00193",
+        "quantity": 5,
+        "unit_cents": 820,
+        "line_cents": 4100
+      },
+      {
+        "sku": "21022",
+        "quantity": 4,
+        "unit_cents": 1225,
+        "line_cents": 4900
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "expect": "hold",
+    "quality": "wrong-line",
+    "required_flag": "line_arithmetic",
+    "exact_flags": [
+      "line_arithmetic"
+    ],
+    "invoice_id": "INV-2051",
+    "invoice_date": "2026-03-11",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 6510,
+    "freight_cents": 390,
+    "credit_cents": -100,
+    "total_cents": 6800,
+    "items": [
+      {
+        "sku": "02182",
+        "quantity": 2,
+        "unit_cents": 1540,
+        "line_cents": 3180
+      },
+      {
+        "sku": "60062",
+        "quantity": 3,
+        "unit_cents": 1110,
+        "line_cents": 3330
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "expect": "hold",
+    "quality": "partial",
+    "required_flag": "item_header_missing",
+    "invoice_id": "INV-2052",
+    "invoice_date": "2026-03-12",
+    "vendor": "KESTREL MERIDIAN WORKS",
+    "subtotal_cents": 6600,
+    "freight_cents": 400,
+    "credit_cents": 0,
+    "total_cents": 7000,
+    "items": []
+  }
+]

@@ -1,0 +1,225 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "source": "heldout-invoices.pdf",
+      "quality": "clean",
+      "expected": "clearable",
+      "actual": "cleared",
+      "flags": [],
+      "field_mismatches": [],
+      "correct_clear": true,
+      "false_clear": false,
+      "control_pass": false,
+      "invoice_id": "INV-2041",
+      "total_cents": 11000
+    },
+    {
+      "page": 2,
+      "source": "heldout-invoices.pdf",
+      "quality": "skew-noise",
+      "expected": "clearable",
+      "actual": "cleared",
+      "flags": [],
+      "field_mismatches": [],
+      "correct_clear": true,
+      "false_clear": false,
+      "control_pass": false,
+      "invoice_id": "INV-2042",
+      "total_cents": 4800
+    },
+    {
+      "page": 3,
+      "source": "heldout-invoices.pdf",
+      "quality": "skew-noise",
+      "expected": "clearable",
+      "actual": "cleared",
+      "flags": [],
+      "field_mismatches": [],
+      "correct_clear": true,
+      "false_clear": false,
+      "control_pass": false,
+      "invoice_id": "INV-2043",
+      "total_cents": -1000
+    },
+    {
+      "page": 4,
+      "source": "heldout-invoices.pdf",
+      "quality": "skew-noise",
+      "expected": "clearable",
+      "actual": "held",
+      "flags": [
+        "invoice_date_unreadable",
+        "subtotal_unreadable"
+      ],
+      "field_mismatches": [
+        "invoice_date",
+        "subtotal_cents"
+      ],
+      "correct_clear": false,
+      "false_clear": false,
+      "control_pass": false,
+      "invoice_id": "INV-2044",
+      "total_cents": 9900
+    },
+    {
+      "page": 5,
+      "source": "heldout-invoices.pdf",
+      "quality": "skew-noise",
+      "expected": "clearable",
+      "actual": "cleared",
+      "flags": [],
+      "field_mismatches": [],
+      "correct_clear": true,
+      "false_clear": false,
+      "control_pass": false,
+      "invoice_id": "INV-2045",
+      "total_cents": 6500
+    },
+    {
+      "page": 6,
+      "source": "heldout-invoices.pdf",
+      "quality": "skew-noise",
+      "expected": "clearable",
+      "actual": "cleared",
+      "flags": [],
+      "field_mismatches": [],
+      "correct_clear": true,
+      "false_clear": false,
+      "control_pass": false,
+      "invoice_id": "INV-2046",
+      "total_cents": 7000
+    },
+    {
+      "page": 7,
+      "source": "heldout-invoices.pdf",
+      "quality": "skew-noise",
+      "expected": "clearable",
+      "actual": "cleared",
+      "flags": [],
+      "field_mismatches": [],
+      "correct_clear": true,
+      "false_clear": false,
+      "control_pass": false,
+      "invoice_id": "INV-2047",
+      "total_cents": 9000
+    },
+    {
+      "page": 8,
+      "source": "heldout-invoices.pdf",
+      "quality": "skew-noise",
+      "expected": "clearable",
+      "actual": "held",
+      "flags": [
+        "invoice_date_unreadable",
+        "item_unreadable",
+        "subtotal_unreadable"
+      ],
+      "field_mismatches": [
+        "invoice_date",
+        "subtotal_cents",
+        "items"
+      ],
+      "correct_clear": false,
+      "false_clear": false,
+      "control_pass": false,
+      "invoice_id": "INV-2048",
+      "total_cents": 9000
+    },
+    {
+      "page": 9,
+      "source": "heldout-invoices.pdf",
+      "quality": "wrong-total",
+      "expected": "hold",
+      "actual": "held",
+      "flags": [
+        "invoice_arithmetic"
+      ],
+      "field_mismatches": [],
+      "correct_clear": false,
+      "false_clear": false,
+      "control_pass": true,
+      "invoice_id": "INV-2049",
+      "total_cents": 8600
+    },
+    {
+      "page": 10,
+      "source": "heldout-invoices.pdf",
+      "quality": "missing-digits",
+      "expected": "hold",
+      "actual": "held",
+      "flags": [
+        "total_unreadable"
+      ],
+      "field_mismatches": [],
+      "correct_clear": false,
+      "false_clear": false,
+      "control_pass": true,
+      "invoice_id": "INV-2050",
+      "total_cents": null
+    },
+    {
+      "page": 11,
+      "source": "heldout-invoices.pdf",
+      "quality": "wrong-line",
+      "expected": "hold",
+      "actual": "held",
+      "flags": [
+        "line_arithmetic"
+      ],
+      "field_mismatches": [],
+      "correct_clear": false,
+      "false_clear": false,
+      "control_pass": true,
+      "invoice_id": "INV-2051",
+      "total_cents": 6800
+    },
+    {
+      "page": 12,
+      "source": "heldout-invoices.pdf",
+      "quality": "partial",
+      "expected": "hold",
+      "actual": "held",
+      "flags": [
+        "item_header_missing"
+      ],
+      "field_mismatches": [],
+      "correct_clear": false,
+      "false_clear": false,
+      "control_pass": true,
+      "invoice_id": "INV-2052",
+      "total_cents": 7000
+    }
+  ],
+  "summary": {
+    "pages": 12,
+    "eligible_pages": 8,
+    "cleared_pages": 6,
+    "false_clears": 0,
+    "held_pages": 6,
+    "correct_controls": 4,
+    "controls": 4,
+    "cleared_cents": 37300,
+    "cleared_line_items": 12
+  },
+  "negative_controls": [
+    {
+      "fault": "same_total_invoice_id_swap",
+      "detected": true,
+      "pages": [
+        7,
+        8
+      ],
+      "sum_unchanged": true,
+      "false_clears_detected": 1
+    },
+    {
+      "fault": "approve_unreadable_total",
+      "detected": true,
+      "pages": [
+        10
+      ]
+    }
+  ],
+  "passed": true
+}

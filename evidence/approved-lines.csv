@@ -1,0 +1,13 @@
+source_pdf,page,invoice_id,sku,quantity,unit_cents,line_cents
+heldout-invoices.pdf,1,INV-2041,00104,2,1840,3680
+heldout-invoices.pdf,1,INV-2041,00802,3,2175,6525
+heldout-invoices.pdf,2,INV-2042,00024,4,725,2900
+heldout-invoices.pdf,2,INV-2042,08230,1,1460,1460
+heldout-invoices.pdf,3,INV-2043,04290,3,835,2505
+heldout-invoices.pdf,3,INV-2043,00337,2,1415,2830
+heldout-invoices.pdf,5,INV-2045,80044,12,315,3780
+heldout-invoices.pdf,5,INV-2045,00570,2,1205,2410
+heldout-invoices.pdf,6,INV-2046,61005,4,680,2720
+heldout-invoices.pdf,6,INV-2046,00016,3,945,2835
+heldout-invoices.pdf,7,INV-2047,00621,2,1280,2560
+heldout-invoices.pdf,7,INV-2047,90803,6,1030,6180
