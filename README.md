@@ -1,5 +1,7 @@
 # Invoice OCR exceptions
 
+![A scanned invoice with unreadable cents illustrates an OCR batch that cleared six of eight eligible pages.](evidence/cover.png)
+
 ## Buyer summary
 
 This workflow turns scanned invoices into checked line items and a review queue that links each exception back to its source PDF page. In a fictional batch using a layout held out from development, it cleared six of eight eligible pages, reconciled 12 lines across invoices totaling $373.00, and made zero false approvals. It flagged all four seeded faults, including unreadable cents, two arithmetic errors, and a partial scan.
